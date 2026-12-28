@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>クリーニングOliveユニバース花巻桜木店｜花巻市のクリーニング</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1f2a33;
+    --sub: #5d6b75;
+    --line: #d5dee4;
+    --accent: #3d4b57;
+    --paper: #ffffff;
+    --mist: #f4f8fa;
+    --mincho: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    --gothic: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--gothic);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 2.1;
+    letter-spacing: 0.06em;
+    word-break: keep-all;
+    line-break: strict;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { display: block; width: 100%; height: auto; object-fit: cover; }
+  a { color: inherit; }
+
+  /* ===== FV ===== */
+  .fv {
+    position: relative;
+    min-height: 100vh;
+    background: url("images/fv.jpg") center / cover no-repeat;
+    overflow: hidden;
+  }
+  .fv-brand {
+    position: absolute;
+    top: 56px;
+    left: 40px;
+    writing-mode: vertical-rl;
+    font-family: var(--mincho);
+    font-size: 13px;
+    letter-spacing: 0.5em;
+    color: var(--ink);
+    z-index: 2;
+  }
+  .fv-catch {
+    position: absolute;
+    top: 72px;
+    left: 96px;
+    writing-mode: vertical-rl;
+    font-family: var(--mincho);
+    font-weight: 500;
+    font-size: clamp(26px, 3vw, 44px);
+    line-height: 2.1;
+    letter-spacing: 0.18em;
+    color: var(--ink);
+    z-index: 2;
+    display: block;
+    white-space: nowrap;
+  }
+  .fv-catch span { display: block; }
+  .fv-side { position: absolute; right: 6%; z-index: 2; }
+  .fv-bottom {
+    right: 3%;
+    bottom: 1%;
+    width: 200px;
+    max-width: calc(100% - 6%);
+  }
+  .fv-intro {
+    font-size: 14px;
+    color: var(--ink);
+    text-align: left;
+    margin-bottom: 14px;
+  }
+  .fv-cta { width: 100%; }
+  .fv-cta p { font-size: 13px; margin-bottom: 14px; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 58px;
+    padding: 0 40px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-family: var(--mincho);
+    font-size: 16px;
+    letter-spacing: 0.25em;
+    border: 1px solid var(--accent);
+    transition: background-color 0.5s ease, color 0.5s ease, transform 0.5s ease, box-shadow 0.5s ease;
+  }
+  .btn:hover {
+    background: #fff;
+    color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(31, 42, 51, 0.12);
+  }
+  .btn--ghost { background: transparent; color: var(--accent); }
+  .btn--ghost:hover { background: var(--accent); color: #fff; }
+  .btn--block { width: 100%; }
+
+  /* ===== Sections ===== */
+  .section { padding: 160px 8vw; }
+  .section--mist { background: var(--mist); }
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 9vw;
+    align-items: center;
+  }
+  .split--reverse { grid-template-columns: 1.1fr 1fr; }
+  .split--reverse .split-img { order: 2; }
+  .split--reverse .split-text { order: 1; }
+  .split-img img { aspect-ratio: 4 / 5; object-fit: cover; }
+  .label {
+    font-family: var(--mincho);
+    font-size: 13px;
+    letter-spacing: 0.4em;
+    color: var(--sub);
+    margin-bottom: 24px;
+  }
+  .heading {
+    font-family: var(--mincho);
+    font-weight: 500;
+    font-size: clamp(24px, 2.6vw, 36px);
+    line-height: 1.8;
+    letter-spacing: 0.14em;
+    margin-bottom: 40px;
+    text-wrap: balance;
+  }
+  .body-text {
+    font-size: 15px;
+    color: var(--sub);
+    margin-bottom: 1.6em;
+    text-wrap: pretty;
+  }
+  .body-text:last-child { margin-bottom: 0; }
+
+  .quote { border-top: 1px solid var(--line); padding-top: 28px; margin-top: 40px; }
+  .stars { font-size: 13px; letter-spacing: 0.2em; color: var(--accent); margin-bottom: 8px; }
+  .quote p { font-size: 15px; color: var(--ink); }
+
+  /* 有ればいいなと思うサービス（画像なし） */
+  .service { max-width: 880px; margin: 0 auto; text-align: left; }
+  .service .label,
+  .service .heading { text-align: center; }
+  .service .heading { margin-bottom: 36px; }
+  .service-lead {
+    font-family: var(--mincho);
+    font-size: 15px;
+    color: var(--sub);
+    border-left: 1px solid var(--line);
+    padding-left: 28px;
+  }
+
+  /* 店舗情報 */
+  .info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9vw;
+    align-items: start;
+  }
+  .info-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .info-table th,
+  .info-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .info-table th {
+    width: 120px;
+    font-weight: 500;
+    color: var(--sub);
+    font-family: var(--mincho);
+  }
+  .info-table a { text-decoration: none; border-bottom: 1px solid var(--line); }
+  .info-table a:hover { color: var(--accent); }
+  .info-actions { display: flex; flex-direction: column; gap: 16px; margin-top: 40px; }
+  .map-wrap { width: 100%; }
+  .map-wrap iframe { width: 100%; height: 420px; border: 0; display: block; }
+  .map-btn { margin-top: 20px; width: 100%; }
+
+  footer {
+    padding: 48px 8vw;
+    text-align: center;
+    font-family: var(--mincho);
+    font-size: 13px;
+    letter-spacing: 0.3em;
+    color: var(--sub);
+    border-top: 1px solid var(--line);
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 900px) {
+    .fv {
+      min-height: auto;
+      padding: 120px 28px 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    .fv-brand { top: 40px; left: 24px; font-size: 11px; }
+    .fv-catch {
+      position: relative;
+      top: auto;
+      left: auto;
+      font-size: clamp(24px, 7vw, 32px);
+      align-self: flex-start;
+      z-index: 2;
+    }
+    .fv-bottom { position: relative; right: auto; bottom: auto; width: 100%; }
+    .fv-cta { width: 100%; }
+    .fv-cta p { margin-bottom: 16px; }
+
+    .section { padding: 100px 28px; }
+    .split,
+    .split--reverse,
+    .info { grid-template-columns: 1fr; gap: 56px; }
+    .split--reverse .split-img,
+    .split--reverse .split-text { order: initial; }
+    .split-img img { aspect-ratio: 4 / 3; }
+    .map-wrap iframe { height: 320px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- FV -->
+<section class="fv">
+  <p class="fv-brand">クリーニングOlive</p>
+
+  <h1 class="fv-catch">
+    <span>毎日の暮らしに、</span>
+    <span>清潔を。</span>
+  </h1>
+
+  <div class="fv-side fv-bottom">
+    <div class="fv-intro">
+      <p>
+        布団・毛布の丸洗いから、<br>
+        衣類・革製品まで。<br>
+        花巻市桜木町で、<br>
+        清潔で安心な仕上がりを<br>
+        お届けしています。
+      </p>
+    </div>
+    <div class="fv-cta">
+      <p>店舗の場所・営業情報はこちら</p>
+      <a class="btn btn--block" href="#info">店舗情報を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- 創業の想い -->
+<section class="section">
+  <div class="split">
+    <div class="split-img">
+      <img src="images/01.jpg" alt="店内の仕上がりイメージ">
+    </div>
+    <div class="split-text">
+      <p class="label">ABOUT US</p>
+      <h2 class="heading">地域とともに、<br>長く続けてきたお店です。</h2>
+      <p class="body-text">
+        1971年の創業以来、花巻市を中心に地域に根ざしたクリーニング店を展開してきました。花巻桜木店は1980年にオープンし、長年にわたり多くのお客さまにご利用いただいています。
+      </p>
+      <p class="body-text">
+        一つひとつの衣類や寝具と丁寧に向き合い、「また頼みたい」と思っていただけるお店を目指しています。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 一押しのサービス・強み -->
+<section class="section section--mist">
+  <div class="split split--reverse">
+    <div class="split-img">
+      <img src="images/02.jpg" alt="衣類・寝具の丁寧な仕上げ">
+    </div>
+    <div class="split-text">
+      <p class="label">SERVICE</p>
+      <h2 class="heading">染み抜きは基本無料。<br>衣類を新品同様に仕上げます。</h2>
+      <p class="body-text">
+        高温多湿の時期にはダニの繁殖が気になるもの。布団や毛布は丸洗いで、清潔に仕上げることを大切にしています。
+      </p>
+      <p class="body-text">
+        撥水・防虫・汗抜きの技術も取り入れ、衣類を新品同様に仕上げる専門クリーニングです。当日仕上げや、エリアによっては無料集配もご利用いただけます。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- お客さまの声 -->
+<section class="section">
+  <div class="split">
+    <div class="split-img">
+      <img src="images/03.jpg" alt="丁寧に仕上げられたお召し物">
+    </div>
+    <div class="split-text">
+      <p class="label">REVIEW</p>
+      <h2 class="heading">お客さまの声</h2>
+      <p class="body-text">
+        毎日身につけるものだからこそ、丁寧な仕事ぶりを大切にしています。
+      </p>
+      <div class="quote">
+        <p class="stars">★★★★★</p>
+        <p>仕事が丁寧です</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 有ればいいなと思うサービス（画像なし） -->
+<section class="section section--mist">
+  <div class="service">
+    <p class="label">NEW SERVICE</p>
+    <h2 class="heading">受付内容の見える化・確認サービス</h2>
+    <p class="service-lead">
+      受付の際に、しみ抜きや仕上げの方法、加工内容、料金などを一緒に確認できるサービスを提案します。依頼内容を明確にすることで、仕上がりに対する認識の違いを防ぎ、安心してご利用いただける環境づくりにつながると考えています。
+    </p>
+  </div>
+</section>
+
+<!-- 店舗情報 -->
+<section class="section" id="info">
+  <div class="info">
+    <div>
+      <p class="label">INFORMATION</p>
+      <h2 class="heading">店舗情報</h2>
+      <table class="info-table">
+        <tr>
+          <th>店名</th>
+          <td>クリーニングOliveユニバース花巻桜木店</td>
+        </tr>
+        <tr>
+          <th>住所</th>
+          <td>岩手県花巻市桜木町2丁目208-2</td>
+        </tr>
+        <tr>
+          <th>電話</th>
+          <td><a href="tel:0198248804">0198-24-8804</a></td>
+        </tr>
+        <tr>
+          <th>営業時間</th>
+          <td>9:00〜13:00 / 14:00〜19:00</td>
+        </tr>
+        <tr>
+          <th>定休日</th>
+          <td>木曜日</td>
+        </tr>
+        <tr>
+          <th>HP</th>
+          <td><a href="https://www.seikosya.net/shop/olive/?id=823" target="_blank" rel="noopener">https://www.seikosya.net/shop/olive/?id=823</a></td>
+        </tr>
+      </table>
+      <div class="info-actions">
+        <a class="btn" href="https://www.seikosya.net/contact/" target="_blank" rel="noopener">お問い合わせフォーム</a>
+      </div>
+    </div>
+
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3083.927820234396!2d141.1060340754639!3d39.38051051805532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f8f673c8ec4915f%3A0xa3a0a389c299e983!2z44Kv44Oq44O844OL44Oz44KwT2xpdmXjg6bjg4vjg5Djg7zjgrnoirHlt7vmoZzmnKjlupc!5e0!3m2!1sja!2sjp!4v1798425047517!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="クリーニングOliveユニバース花巻桜木店 地図"></iframe>
+      <a class="btn btn--ghost map-btn" href="https://www.google.com/maps/search/?api=1&query=39.38051051805532,141.1060340754639" target="_blank" rel="noopener">地図を開く</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © クリーニングOlive ユニバース花巻桜木店
+</footer>
+
+</body>
+</html>
